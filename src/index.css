@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  }
+}
+
+.shadow-level-1 {
+  box-shadow: 0 4px 20px -2px rgba(6, 182, 212, 0.08);
+}
+
+.shadow-level-2 {
+  box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.12), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+}
+
+.shadow-level-3-cta {
+  box-shadow: 0 12px 24px -4px rgba(249, 115, 22, 0.35);
+}
+
+.shadow-level-3-cyan {
+  box-shadow: 0 12px 24px -4px rgba(6, 182, 212, 0.28);
+}
+
+.border-agua {
+  border: 1px solid rgba(6, 182, 212, 0.15);
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@keyframes puragotaPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.45);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(6, 182, 212, 0);
+    transform: scale(1.03);
+  }
+}
+
+.animate-tracker-pulse {
+  animation: puragotaPulse 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tracker-pulse {
+    animation: none;
+  }
+}
