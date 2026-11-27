@@ -40,7 +40,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <PuraGotaLogoMark className="w-7 h-7 md:w-8 md:h-8 shrink-0" />
             <span className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-[#0F172A]">
-              PuraGota
+              AguaFast
             </span>
           </button>
 
@@ -53,11 +53,10 @@ export const Header: React.FC<HeaderProps> = ({
                   key={item.id}
                   type="button"
                   onClick={() => onNavigate(item.id)}
-                  className={`relative py-2 text-sm font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06B6D4] rounded-md ${
-                    isActive
+                  className={`relative py-2 text-sm font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06B6D4] rounded-md ${isActive
                       ? 'text-[#00687A] font-bold'
                       : 'text-[#3D494C] hover:text-[#0F172A]'
-                  }`}
+                    }`}
                 >
                   {item.label}
                   {isActive && (
@@ -110,9 +109,8 @@ export const Header: React.FC<HeaderProps> = ({
                 key={item.id}
                 type="button"
                 onClick={() => onNavigate(item.id)}
-                className={`flex flex-col items-center justify-center min-h-[44px] rounded-2xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06B6D4] ${
-                  isActive ? 'text-[#00687A]' : 'text-[#64748B] hover:text-[#0F172A]'
-                }`}
+                className={`flex flex-col items-center justify-center min-h-[44px] rounded-2xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06B6D4] ${isActive ? 'text-[#00687A]' : 'text-[#64748B] hover:text-[#0F172A]'
+                  }`}
               >
                 <Icon
                   className={`w-5 h-5 ${isActive ? 'stroke-[2.4]' : 'stroke-[1.9]'}`}

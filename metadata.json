@@ -1,6 +1,8 @@
 {
-  "name": "PuraGota",
+  "name": "Purificadora AguaFast",
   "description": "Plataforma urbana de reparto de garrafones de agua purificada de 20 litros en México.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

@@ -222,8 +222,8 @@ export default function App() {
         nextStep === TrackerStep.GARRAFONERA
           ? 18
           : nextStep === TrackerStep.EN_CAMINO
-          ? 9
-          : 0;
+            ? 9
+            : 0;
       if (nextStep === TrackerStep.ENTREGADO) {
         setHistory((h) =>
           h.map((entry, i) => (i === 0 ? { ...entry, status: 'Entregado' } : entry))
@@ -240,10 +240,10 @@ export default function App() {
         step === TrackerStep.CONFIRMADO
           ? 24
           : step === TrackerStep.GARRAFONERA
-          ? 18
-          : step === TrackerStep.EN_CAMINO
-          ? 11
-          : 0;
+            ? 18
+            : step === TrackerStep.EN_CAMINO
+              ? 11
+              : 0;
       return { ...prev, step, etaMinutes: eta };
     });
   };
@@ -278,9 +278,8 @@ export default function App() {
 
       {/* Main Content Container */}
       <main
-        className={`flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-8 ${
-          cartCount > 0 ? 'pb-36 md:pb-24' : 'pb-24 md:pb-12'
-        }`}
+        className={`flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-8 ${cartCount > 0 ? 'pb-36 md:pb-24' : 'pb-24 md:pb-12'
+          }`}
       >
         {activeScreen === ScreenTab.PEDIR && (
           <CatalogScreen
@@ -339,7 +338,7 @@ export default function App() {
       {/* Clean Editorial Footer (Desktop) */}
       <footer className="hidden md:block border-t border-[#E0F2FE] bg-white/70">
         <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between text-xs text-[#3D494C]">
-          <span>© 2026 PuraGota · Agua Purificada de 20L a Domicilio en México</span>
+          <span>© 2026 Purificadora AguaFast · Agua Purificada de 20L a Domicilio en México</span>
           <div className="flex items-center gap-6">
             <button
               type="button"
